@@ -1,0 +1,15 @@
+/tools/
+/dist/
+/workspace-data/
+/data_cache/
+/hourly-meters/
+*.exe
+*.dll
+*.whl
+*.parquet
+*.csv
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
